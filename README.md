@@ -1,42 +1,66 @@
-Hi there 👋,
-
-# I am Soy Seangly
+# Soy Seangly (`សយ ស៊ាងលី`)
 
 **Computer Science Student (Year 2)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
-*Focused on Software Engineering, Algorithms, and Full-Stack Web Development.*
+Building full-stack web applications, interactive interfaces, and practical software tools.
 
-[![Email](https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/seangly33)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat-square&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
+[![Email](https://img.shields.io/badge/Email-seangly.soy13%40gmail.com-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
 
 ---
 
 ### About Me
-- 🎓 Second-year Computer Science undergraduate at the **Institute of Technology of Cambodia (ITC)**
-- 🔭 Building practical software and web development projects to strengthen my engineering skills
-- 🌱 Studying data structures, algorithms, databases, and full-stack web development
-- 💼 Open to **Software Engineering Internships** and collaborative technical projects
+
+- Second-year Computer Science undergraduate at the **Institute of Technology of Cambodia (ITC)** (Expected Graduation: 2028)
+- Focused on **full-stack web development**, clean UI engineering, relational databases, and core algorithms
+- Passionate about bilingual (**Khmer & English**) products built for real users in Cambodia
+- Open to **Software Engineering Internships** and collaborative engineering projects
 
 ---
 
-### Languages & Tools
+### Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Gallery Coffee & Bakery POS](https://github.com/seangly33/gallery-coffee-pos)** | Full-stack bilingual (Khmer/EN) Point of Sale system with dual currency (USD/KHR), PBKDF2 PIN role access control, thermal receipts, loyalty points, and offline-capable PWA shell. | `Python` `Flask` `SQLite` `JavaScript` `PWA` | [Code](https://github.com/seangly33/gallery-coffee-pos) |
+| **[Chi Kraeng District Guide](https://github.com/seangly33/chi-kraeng-district)** | Bilingual (EN/KM) hometown guide for Kampong Kdei Village, Siem Reap — featuring Spean Praptos, local food, accessible lightbox gallery, and multi-pin Google Map. | `HTML5` `CSS3` `JavaScript` `i18n` | [Live](https://seangly33.github.io/chi-kraeng-district/) · [Code](https://github.com/seangly33/chi-kraeng-district) |
+| **[Soy Seangly Portfolio](https://github.com/seangly33/soy-seangly-portfolio)** | Zero-dependency personal software engineering portfolio with live studio accent switching, interactive case-study dialog, and Node.js server. | `HTML5` `CSS3` `JavaScript` `Node.js` | [Live](https://soy-seangly-portfolio.vercel.app) · [Code](https://github.com/seangly33/soy-seangly-portfolio) |
+| **[SEANGLY.EXE Interactive Portfolio](https://github.com/seangly33/seangly-portfolio)** | 120fps delta-time 16-bit side-scrolling portfolio set in Cambodia, organized into modular `frontend/`, `backend/`, and `tests/`. | `Canvas` `JavaScript` `Node.js` `Vercel` | [Live](https://seangly-portfolio.vercel.app) · [Code](https://github.com/seangly33/seangly-portfolio) |
+
+---
+
+### Technical Stack
+
+**Languages**  
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks, Backend & Data**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Tools & Deployment**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
 ### Education
 
 **Institute of Technology of Cambodia (ITC)** — Phnom Penh, Cambodia  
-*Computer Science — Year 2 (Expected Graduation: 2028)*  
-Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Web Development, Database Management Systems.
+*B.Eng. / Computer Science — Year 2 (Expected Graduation: 2028)*  
+Relevant Coursework: Data Structures & Algorithms · Object-Oriented Programming · Web Development · Database Management Systems
 
 ---
 
 ### Contact
-Open to internship opportunities and engineering collaborations.  
-Reach me via [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/seangly-soy-188288453/).
+
+Open to **internship opportunities** and software engineering collaborations.  
+Email: [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com) · LinkedIn: [Soy Seangly](https://www.linkedin.com/in/seangly-soy-188288453/) · Portfolio: [soy-seangly-portfolio.vercel.app](https://soy-seangly-portfolio.vercel.app)
