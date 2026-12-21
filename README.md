@@ -1,6 +1,6 @@
 Hi there 👋,
 
-# Soy Seangly
+# I am Soy Seangly
 
 **Computer Science Student (Year 2)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
 *Focused on Software Engineering, Algorithms, and Full-Stack Web Development.*
