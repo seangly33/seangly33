@@ -1,4 +1,5 @@
 Hi there 👋,
+
 # Soy Seangly
 
 **Computer Science Student (Year 2)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
@@ -17,7 +18,13 @@ Second-year Computer Science undergraduate at the **Institute of Technology of C
 
 ### Languages & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,git,github,vscode" alt="Programming Languages and Tools" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="36" height="36" alt="C" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="36" height="36" alt="CSS3" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" />
 </p>
 
 ---
