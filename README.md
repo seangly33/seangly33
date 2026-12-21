@@ -1,9 +1,4 @@
-Hi There
-
-git clone https://github.com/seangly33/seangly33.git
-cd seangly33
-
-cat << 'EOF' > README.md
+Hi there 👋,
 # Soy Seangly
 
 **Computer Science Student (Year 2)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
@@ -20,6 +15,13 @@ Second-year Computer Science undergraduate at the **Institute of Technology of C
 
 ---
 
+### Languages & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,git,github,vscode" alt="Programming Languages and Tools" />
+</p>
+
+---
+
 ### Education
 
 **Institute of Technology of Cambodia (ITC)** — Phnom Penh, Cambodia  
@@ -31,8 +33,3 @@ Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, 
 ### Contact
 Open to internship opportunities and engineering collaborations.  
 Reach me via [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/seangly-soy-188288453/).
-EOF
-
-git add README.md
-git commit -m "Update GitHub profile README for CV"
-git push origin main
