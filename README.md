@@ -1,24 +1,32 @@
-# Soy Seangly (`សយ ស៊ាងលី`)
+<div align="center">
 
-**Computer Science Student (Year 2)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
-Building full-stack web applications, interactive interfaces, and practical software tools.
+# Hi, I'm Soy Seangly (`សយ ស៊ាងលី`) 👋
+
+**Computer Science Student (Year 2 → Year 3)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
+*Building full-stack web applications, sharpening Data Structures & Algorithms, and preparing for a Software Engineering Internship.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat-square&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
 [![Email](https://img.shields.io/badge/Email-seangly.soy13%40gmail.com-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
 
----
-
-### About Me
-
-- Second-year Computer Science undergraduate at the **Institute of Technology of Cambodia (ITC)** (Expected Graduation: 2028)
-- Focused on **full-stack web development**, clean UI engineering, relational databases, and core algorithms
-- Passionate about bilingual (**Khmer & English**) products built for real users in Cambodia
-- Open to **Software Engineering Internships** and collaborative engineering projects
+</div>
 
 ---
 
-### Featured Projects
+### ✨ About Me
+
+<img align="right" width="320" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime coding desk" />
+
+- 🎓 Computer Science undergraduate at **Institute of Technology of Cambodia (ITC)** — wrapping up Year 2, heading into Year 3 *(Expected Graduation: 2028)*
+- 💻 Focusing on **Full-Stack Web Development** & **Data Structures and Algorithms** (`C++`, `Python`, `JavaScript`)
+- 🌏 Passionate about bilingual (**Khmer & English**) products built for real users in Cambodia
+- 🚀 Looking forward to **Software / Web Development Internships** next year and collaborative engineering projects
+
+<br clear="right" />
+
+---
+
+### 🚀 Featured Projects
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -28,9 +36,10 @@ Building full-stack web applications, interactive interfaces, and practical soft
 
 ---
 
-### Technical Stack
+### 🛠️ Technical Stack
 
 **Languages**  
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -51,15 +60,15 @@ Building full-stack web applications, interactive interfaces, and practical soft
 
 ---
 
-### Education
+### 🎓 Education
 
 **Institute of Technology of Cambodia (ITC)** — Phnom Penh, Cambodia  
-*B.Eng. / Computer Science — Year 2 (Expected Graduation: 2028)*  
+*B.Eng. / Computer Science — Year 2 → Year 3 (Expected Graduation: 2028)*  
 Relevant Coursework: Data Structures & Algorithms · Object-Oriented Programming · Web Development · Database Management Systems
 
 ---
 
-### Contact
+### 📫 Contact
 
 Open to **internship opportunities** and software engineering collaborations.  
 Email: [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com) · LinkedIn: [Soy Seangly](https://www.linkedin.com/in/seangly-soy-188288453/) · Portfolio: [soy-seangly-portfolio.vercel.app](https://soy-seangly-portfolio.vercel.app)
