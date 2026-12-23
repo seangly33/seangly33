@@ -1,13 +1,17 @@
 <div align="center">
 
+<img src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" width="420" alt="Anime coding desk" />
+
 # Hi, I'm Soy Seangly (`សយ ស៊ាងលី`) 👋
 
 **Computer Science Student (Year 2 → Year 3)** · **Institute of Technology of Cambodia (ITC)** · Phnom Penh, Cambodia  
 *Building full-stack web applications, sharpening Data Structures & Algorithms, and preparing for a Software Engineering Internship.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat-square&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
-[![Email](https://img.shields.io/badge/Email-seangly.soy13%40gmail.com-374151?style=flat-square&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
+<br />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soy_Seangly-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
+[![Gmail](https://img.shields.io/badge/Gmail-seangly.soy13%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
 
 </div>
 
@@ -15,14 +19,10 @@
 
 ### ✨ About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime coding desk" />
-
 - 🎓 Computer Science undergraduate at **Institute of Technology of Cambodia (ITC)** — wrapping up Year 2, heading into Year 3 *(Expected Graduation: 2028)*
 - 💻 Focusing on **Full-Stack Web Development** & **Data Structures and Algorithms** (`C++`, `Python`, `JavaScript`)
 - 🌏 Passionate about bilingual (**Khmer & English**) products built for real users in Cambodia
 - 🚀 Looking forward to **Software / Web Development Internships** next year and collaborative engineering projects
-
-<br clear="right" />
 
 ---
 
@@ -96,8 +96,10 @@ I'm always practicing step by step and leveling up my fundamentals:
 Always happy to connect with fellow students, developers, and engineering teams!  
 Open to **Software / Web Development Internships** and collaborative projects.
 
-- **Email:** [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com)
-- **LinkedIn:** [Soy Seangly](https://www.linkedin.com/in/seangly-soy-188288453/)
-- **Portfolio:** [soy-seangly-portfolio.vercel.app](https://soy-seangly-portfolio.vercel.app)
+<br />
+
+[![Gmail](https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
 
 <br clear="right" />
