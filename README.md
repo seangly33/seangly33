@@ -15,12 +15,27 @@
 
 ### ✨ About Me
 
-<img align="right" width="320" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime coding desk" />
+<img align="right" width="300" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime coding desk" />
 
 - 🎓 Computer Science undergraduate at **Institute of Technology of Cambodia (ITC)** — wrapping up Year 2, heading into Year 3 *(Expected Graduation: 2028)*
 - 💻 Focusing on **Full-Stack Web Development** & **Data Structures and Algorithms** (`C++`, `Python`, `JavaScript`)
 - 🌏 Passionate about bilingual (**Khmer & English**) products built for real users in Cambodia
 - 🚀 Looking forward to **Software / Web Development Internships** next year and collaborative engineering projects
+
+<br clear="right" />
+
+---
+
+### 🌱 Currently Learning & Still Improving
+
+<img align="right" width="280" src="https://media.giphy.com/media/6FGpEVeEvXdFvCNqn9/giphy.gif" alt="Anime focused learning and coding" />
+
+I'm always practicing step by step and leveling up my fundamentals:
+
+- 🧠 **Data Structures & Algorithms (`C++` / `Python`)** — Big-O complexity, Arrays & Strings, Hash Maps, Two Pointers, Stacks & Queues, Linked Lists, Trees & Graphs
+- 🌐 **Full-Stack Web Development (`JavaScript`)** — Modern React interfaces, Node.js & Express REST APIs, authentication, and clean UI architecture
+- 🗄️ **Databases & Backend Design** — Modeling relational data cleanly with PostgreSQL and SQLite
+- 🎯 **Next Goal** — Building stronger portfolio projects and preparing for **Year 3 Software Engineering Internships**
 
 <br clear="right" />
 
@@ -60,15 +75,29 @@
 
 ---
 
-### 🎓 Education
+### 🎓 Education & Learning Journey
+
+<img align="right" width="280" src="https://media.giphy.com/media/6XX4V0O8a0xdS/giphy.gif" alt="Studio Ghibli anime study desk" />
 
 **Institute of Technology of Cambodia (ITC)** — Phnom Penh, Cambodia  
-*B.Eng. / Computer Science — Year 2 → Year 3 (Expected Graduation: 2028)*  
-Relevant Coursework: Data Structures & Algorithms · Object-Oriented Programming · Web Development · Database Management Systems
+*B.Eng. / Computer Science — Year 2 → Year 3 (Expected Graduation: 2028)*
+
+- **Core Coursework:** Data Structures & Algorithms · Object-Oriented Programming · Web Development · Database Management Systems
+- **Learning Philosophy:** Understand the *how* and *why* step by step, practice consistently, and turn concepts into real working projects
+
+<br clear="right" />
 
 ---
 
-### 📫 Contact
+### 📫 Let's Connect
 
-Open to **internship opportunities** and software engineering collaborations.  
-Email: [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com) · LinkedIn: [Soy Seangly](https://www.linkedin.com/in/seangly-soy-188288453/) · Portfolio: [soy-seangly-portfolio.vercel.app](https://soy-seangly-portfolio.vercel.app)
+<img align="right" width="210" src="https://media.giphy.com/media/VUC9YdLSnKuJy/giphy.gif" alt="Friendly anime wave" />
+
+Always happy to connect with fellow students, developers, and engineering teams!  
+Open to **Software / Web Development Internships** and collaborative projects.
+
+- **Email:** [seangly.soy13@gmail.com](mailto:seangly.soy13@gmail.com)
+- **LinkedIn:** [Soy Seangly](https://www.linkedin.com/in/seangly-soy-188288453/)
+- **Portfolio:** [soy-seangly-portfolio.vercel.app](https://soy-seangly-portfolio.vercel.app)
+
+<br clear="right" />
