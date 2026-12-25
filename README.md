@@ -9,9 +9,9 @@
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soy_Seangly-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
-[![Gmail](https://img.shields.io/badge/Gmail-seangly.soy13%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&labelColor=7C3AED&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soy_Seangly-00A0DC?style=for-the-badge&labelColor=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/seangly-soy-188288453/)&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-seangly.soy13%40gmail.com-F97316?style=for-the-badge&labelColor=D93025&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
 
 </div>
 
@@ -63,15 +63,15 @@ I'm always practicing step by step and leveling up my fundamentals:
 
 **Frameworks, Backend & Data**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Express](https://img.shields.io/badge/Express-475569?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-0D9488?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-0F80CC?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **Tools & Deployment**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-6E40C9?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
@@ -98,8 +98,8 @@ Open to **Software / Web Development Internships** and collaborative projects.
 
 <br />
 
-[![Gmail](https://img.shields.io/badge/Gmail-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seangly-soy-188288453/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
+[![Gmail](https://img.shields.io/badge/Gmail-Email_Me-F97316?style=for-the-badge&labelColor=D93025&logo=gmail&logoColor=white)](mailto:seangly.soy13@gmail.com)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00A0DC?style=for-the-badge&labelColor=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/seangly-soy-188288453/)&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0EA5E9?style=for-the-badge&labelColor=7C3AED&logo=vercel&logoColor=white)](https://soy-seangly-portfolio.vercel.app)
 
 <br clear="right" />
